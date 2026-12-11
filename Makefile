@@ -4,6 +4,7 @@ BINDIR := $(PREFIX)/bin
 .PHONY: install uninstall test hooks
 
 install:
+	mkdir -p "$(BINDIR)"
 	ln -sf "$(CURDIR)/pdfsecret" "$(BINDIR)/pdfsecret"
 
 uninstall:
